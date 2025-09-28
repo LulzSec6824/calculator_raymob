@@ -4,7 +4,6 @@
 #include "../includes/button.h"
 #include "../includes/calculator.h"
 #include "../includes/display.h"
-#include "../includes/embedded_resources.h"
 #ifndef RELEASE_BUILD
 #include "../includes/metrics.h"
 #endif

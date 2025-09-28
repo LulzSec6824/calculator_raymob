@@ -17,7 +17,7 @@ void PerformanceMetrics::endFrame() {
     avgFrameTime = avgFrameTime + smoothingFactor * (frameTime - avgFrameTime);
 }
 
-int PerformanceMetrics::getFPS() const { return GetFPS(); }
+int PerformanceMetrics::getFPS() { return GetFPS(); }
 
 double PerformanceMetrics::getFrameTime() const { return frameTime; }
 
@@ -28,5 +28,5 @@ std::string PerformanceMetrics::getPerformanceInfo() const {
     char buffer[bufferSize];
     std::snprintf(buffer, bufferSize, "FPS: %d | Frame: %.2f ms | Avg: %.2f ms",
                   getFPS(), frameTime, avgFrameTime);
-    return std::string(buffer);
+    return {buffer};
 }

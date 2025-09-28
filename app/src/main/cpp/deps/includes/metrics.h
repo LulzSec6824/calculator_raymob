@@ -15,7 +15,7 @@ class PerformanceMetrics {
     PerformanceMetrics() = default;
     void startFrame();
     void endFrame();
-    int getFPS() const;
+    static int getFPS() ;
     double getFrameTime() const;
     double getAvgFrameTime() const;
     std::string getPerformanceInfo() const;

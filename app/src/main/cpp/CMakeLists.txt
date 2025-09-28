@@ -33,7 +33,6 @@ file(GLOB_RECURSE DEPS_SOURCES
     "${CMAKE_SOURCE_DIR}/deps/src/metrics.cpp"
     "${CMAKE_SOURCE_DIR}/deps/src/parser.cpp"
     "${CMAKE_SOURCE_DIR}/deps/src/theme.cpp"
-    "${CMAKE_SOURCE_DIR}/deps/src/winmain.cpp"
 )
 list(APPEND SOURCES ${DEPS_SOURCES})
 

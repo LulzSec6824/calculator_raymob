@@ -11,6 +11,7 @@ public class DisplayManager {
     NativeActivity activity;
     public Display display;
 
+    @SuppressWarnings("deprecation")
     public DisplayManager(android.content.Context context) {
         activity = (NativeActivity)(context);
         if (BuildConfig.FEATURE_DISPLAY_KEEP_ON) {
@@ -37,6 +38,7 @@ public class DisplayManager {
         }
     }
 
+    @SuppressWarnings("deprecation")
     public void setImmersiveMode() {
         activity.getWindow().getDecorView().setSystemUiVisibility(
             View.SYSTEM_UI_FLAG_FULLSCREEN              |
